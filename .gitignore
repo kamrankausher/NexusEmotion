@@ -1,0 +1,36 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/app/__pycache__/
+backend/app/**/__pycache__/
+*.pyc
+*.pyo
+
+# Downloaded AI Models (auto-downloaded by scripts/download_models.py)
+backend/ml_models/*.onnx
+backend/ml_models/*.xml
+
+# HuggingFace cache
+.cache/
+
+# Node.js
+frontend/node_modules/
+frontend/dist/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local

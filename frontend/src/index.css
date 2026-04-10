@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #0B0F19;
+  --color-card: #151b2b;
+  --color-primary: #6366f1;
+  --color-secondary: #a855f7;
+  --color-accent: #f43f5e;
+  --color-happy: #10b981;
+  --color-sad: #3b82f6;
+  --color-angry: #ef4444;
+  --color-neutral: #6b7280;
+  --color-fear: #8b5cf6;
+  --color-surprise: #f59e0b;
+  --color-disgust: #84cc16;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-gray-100 font-sans antialiased m-0 p-0 overflow-x-hidden;
+  }
+}
+
+/* Glassmorphism utilities */
+@utility glass-panel {
+  @apply bg-card/60 backdrop-blur-md border border-white/10 shadow-xl rounded-2xl;
+}
