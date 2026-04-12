@@ -1,6 +1,6 @@
 # NexusEmotion: Multi-Modal Emotion Recognition System
 
-NexusEmotion is an industry-grade, end-to-end Multi-Modal Emotion Recognition System built for Human-Computer Interaction (HCI). It fuses real-time predictions from Facial Expressions (Video), Vocal Tone (Audio), and Chat (Text) to produce a highly accurate, unified emotional state.
+NexusEmotion is an industry-grade, end-to-end Multi-Modal Emotion Recognition System built for Human-Computer Interaction (HCI). It fuses real-time predictions from Facial Expressions (Video), Vocal Tone (Audio), and Chat (Text) to produce a highly accurate, unified emotional state...
 
 ## 🚀 Features
 
