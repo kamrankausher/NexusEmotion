@@ -110,3 +110,5 @@ Fuses previously aggregated predictions into a final emotion.
 5. Build Command: `pip install -r requirements.txt && python scripts/download_models.py`
 6. Start Command: `uvicorn app.main:app --host 0.0.0.0 --port 10000`
 7. Deploy! Update the Frontend's websockets/axios URLs to point to your new Render URL.
+
+# Made by Kmaran Kausher
