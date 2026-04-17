@@ -72,7 +72,7 @@ npm install
 npm run dev
 ```
 
-Navigate to `http://localhost:5173` to view the dashboard!
+Navigate to **`http://localhost:5173`** to view the dashboard!
 
 ## 📡 API Documentation
 
